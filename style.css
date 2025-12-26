@@ -1,0 +1,91 @@
+body{
+    background-image:linear-gradient(to bottom,rgb(19, 10, 10),blue) ;
+    height: 837px;
+      font-family: "Roboto", sans-serif;
+
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    color: grey;
+    margin-top: -20px;
+    
+}
+
+.bank{
+    color: blue;
+    font-size: 30px;
+    list-style: none;
+    margin-left: -90px;
+    margin-top: 50px;
+}
+
+span{
+    color: white;
+    font-size: 30px;
+    margin-left: -5px;
+}
+
+.navbar{
+    margin-left: 200px;
+    
+}
+li{
+    margin-left: 110px;
+}
+
+#join{
+    border-radius: 15px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+    padding: 10px 15px;
+    margin-top: -10px;
+    margin-left: 150px;
+}
+
+h1{
+    color: white;
+    font-size: 50px;
+    margin-left: 110px;
+    margin-top: 70px;
+}
+
+#easy{
+    font-size: 50px;
+    color:blue ;
+}
+
+p{
+    color: white;
+    margin-left: 110px;
+    margin-top: -10px;
+}
+
+button{
+    border-radius: 15px;
+    background-color: rgb(5, 117, 223);
+    color: white;
+    padding: 15px 22px;
+    margin-left:110px ;
+    margin-top: 20px;
+}
+
+.track{
+    font-size: 40px;
+    color: white;
+    margin-left: 500px;
+}
+
+.para{
+    color: white;
+    margin-left: 500px;
+}
+  
+.footer{
+    
+    margin-left: 800px;
+    margin-top: -550px;
+    
+}
